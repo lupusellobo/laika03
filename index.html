@@ -3,11 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LAIKA 03 — CAMINO 2 V122 · TEXTOS FINALES</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+<title>LAIKA 03 · Estudio creativo de audio — Bogotá</title>
+<meta name="description" content="LAIKA 03 es un estudio creativo de audio en Bogotá. Identidad sonora, música original, diseño sonoro, supervisión musical, voces y podcasts para marcas.">
+<meta name="theme-color" content="#030303">
+<link rel="canonical" href="https://lupusellobo.github.io/laika03/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="LAIKA 03">
+<meta property="og:title" content="LAIKA 03 · Hacemos que las marcas suenen a lo que son">
+<meta property="og:description" content="LAIKA 03 es un estudio creativo de audio en Bogotá. Identidad sonora, música original, diseño sonoro, supervisión musical, voces y podcasts para marcas.">
+<meta property="og:url" content="https://lupusellobo.github.io/laika03/">
+<meta property="og:image" content="https://lupusellobo.github.io/laika03/assets/og-laika03.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LAIKA 03 — Hacemos que las marcas suenen a lo que son">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LAIKA 03 · Hacemos que las marcas suenen a lo que son">
+<meta name="twitter:description" content="LAIKA 03 es un estudio creativo de audio en Bogotá. Identidad sonora, música original, diseño sonoro, supervisión musical, voces y podcasts para marcas.">
+<meta name="twitter:image" content="https://lupusellobo.github.io/laika03/assets/og-laika03.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LAIKA 03","url":"https://lupusellobo.github.io/laika03/","logo":"https://lupusellobo.github.io/laika03/assets/icon-512.png","email":"audio@laika03.com","address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"},"sameAs":["https://www.instagram.com/laika_studio"]}</script>
+<!-- Fuentes locales: se precargan para que el primer dibujado ya use la tipografía correcta (sin flash) -->
+<link rel="preload" href="assets/hero_carlos_keyboard_tattoo_v120.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="assets/fonts/laika03-display-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/michroma-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* ---------- FUENTES (locales) ---------- */
+@font-face{font-family:"Laika 03 Display";src:url("assets/fonts/laika03-display-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+/* La fuente Laika no trae el signo ×: se toma de Michroma solo para ese carácter */
+@font-face{font-family:"Laika 03 Display";src:url("assets/fonts/michroma-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block;unicode-range:U+00D7}
+@font-face{font-family:"Michroma";src:url("assets/fonts/michroma-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-latin-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:block}
+/* Encabezados reales (h1/h2) con el mismo comportamiento que tenían los div */
+:where(h1,h2).laika-display-title{margin:0;font-size:inherit;font-weight:inherit}
 :root{
   --ink:#030303;
   --bone:#f4f0e6;
@@ -79,7 +115,7 @@ section{position:relative}
 .artbed,.texture,.grain,.scan,.glitch-lines,.glitch-blocks{position:absolute;inset:0;pointer-events:none}
 .artbed{
   z-index:0;
-  background-image:url("assets/signal_bed.jpg");
+  background-image:url("assets/signal_bed.webp");
   background-size:cover;
   background-position:center;
   opacity:.18;
@@ -173,7 +209,7 @@ section{position:relative}
 .action:hover .circle{background:var(--bone);color:#030303;transform:translateX(2px)}
 
 /* ====================== 01 HERO ====================== */
-.hero{--tex:url("assets/tex_hero.jpg")}
+.hero{--tex:url("assets/tex_hero.webp")}
 .hero .inner{display:grid;grid-template-columns:51% 49%;align-items:center}
 .hero-copy{position:relative;z-index:12;padding-top:26px}
 .hero-kicker{font:500 10px/1.08 "IBM Plex Mono";text-transform:uppercase;width:100px}
@@ -194,7 +230,7 @@ section{position:relative}
   mix-blend-mode:screen}
 
 /* ====================== 02 NEWS ====================== */
-.news{--tex:url("assets/tex_news.jpg")}
+.news{--tex:url("assets/tex_news.webp")}
 .news .inner{display:grid;grid-template-columns:38% 62%;align-items:center}
 .news-copy{position:relative;z-index:10;padding-left:8px}
 .news-title{width:min(320px,26vw);margin:15px 0 12px}
@@ -213,7 +249,7 @@ section{position:relative}
 .news-tag{position:absolute;left:3%;bottom:2%;font:600 8px "IBM Plex Mono";text-transform:uppercase;color:#030303;background:var(--acid);padding:8px 12px;transform:rotate(-.8deg);box-shadow:8px 5px 0 #030303}
 
 /* ====================== 03 BRANDS ====================== */
-.brands{--tex:url("assets/tex_brands.jpg")}
+.brands{--tex:url("assets/tex_brands.webp")}
 .brands .inner{display:grid;grid-template-columns:35% 65%;align-items:center}
 .brand-art{height:76vh;position:relative}
 .brand-art .headphones{width:73%;left:-5%;top:20%;transform:rotate(-7deg)}
@@ -229,7 +265,7 @@ section{position:relative}
 .brands:after{content:"";position:absolute;z-index:7;left:0;right:0;bottom:15%;height:1px;background:linear-gradient(90deg,transparent,#b67b273a,transparent)}
 
 /* ====================== 04 WORK ====================== */
-.work{--tex:url("assets/tex_work.jpg")}
+.work{--tex:url("assets/tex_work.webp")}
 .work .inner{display:flex;flex-direction:column;justify-content:center}
 .work .work-wordmark{
   position:absolute;
@@ -438,7 +474,7 @@ section{position:relative}
 }
 
 /* ====================== 05 D1 ====================== */
-.d1{--tex:url("assets/tex_d1.jpg")}
+.d1{--tex:url("assets/tex_d1.webp")}
 .d1 .inner{display:grid;grid-template-columns:37% 63%;align-items:center}
 .d1-copy{position:relative;z-index:15}
 .d1-title{width:min(560px,46vw);margin:16px 0}
@@ -507,7 +543,7 @@ section{position:relative}
 }
 
 /* ====================== 06 SERVICES ====================== */
-.services{--tex:url("assets/tex_services.jpg")}
+.services{--tex:url("assets/tex_services.webp")}
 .services .inner{display:grid;grid-template-columns:47% 53%;align-items:center}
 .services-copy{position:relative;z-index:15}
 .services-title{width:min(580px,47vw);margin:13px 0 18px}
@@ -595,7 +631,7 @@ section{position:relative}
 }
 
 /* ====================== 07 METHOD ====================== */
-.method{--tex:url("assets/tex_method.jpg")}
+.method{--tex:url("assets/tex_method.webp")}
 .method .glitch-lines{opacity:1;filter:saturate(3.2) contrast(1.55);animation-duration:6.1s}
 .method .glitch-blocks{opacity:1;filter:saturate(3.5) contrast(1.6);animation-duration:5.4s}
 .method-data-grid,.method-vector-tear,.method-thrust-noise,.method-noise-storm{position:absolute;pointer-events:none;opacity:0;mix-blend-mode:screen}
@@ -640,7 +676,7 @@ section{position:relative}
 @media (prefers-reduced-motion:reduce){.method-data-grid,.method-vector-tear,.method-thrust-noise,.method-noise-storm{animation:none!important}}
 
 /* ====================== 08 ABOUT ====================== */
-.about{--tex:url("assets/tex_about.jpg")}
+.about{--tex:url("assets/tex_about.webp")}
 .about .inner{display:grid;grid-template-columns:29% 71%;align-items:stretch;padding-right:0}
 .about-left{position:relative;z-index:10}
 .about-copy{font:400 13px/1.6 "IBM Plex Mono";max-width:235px;margin-top:48px}
@@ -651,7 +687,7 @@ section{position:relative}
 .about-photo .capsule{width:9%;right:5%;bottom:5%;transform:rotate(24deg)}
 
 /* ====================== 09 AWARDS ====================== */
-.awards{--tex:url("assets/tex_awards.jpg")}
+.awards{--tex:url("assets/tex_awards.webp")}
 .awards .glitch-lines{opacity:1;filter:saturate(3.4) contrast(1.75);animation-duration:3.8s}
 .awards .glitch-blocks{opacity:1;filter:saturate(3.6) contrast(1.8);animation-duration:3.2s}
 .awards .signal-tear{height:25px;opacity:.62;filter:saturate(3.5) contrast(1.65);animation-duration:3.6s}
@@ -676,7 +712,7 @@ section{position:relative}
 .awards-action{margin-top:15px}
 
 /* ====================== FINAL ====================== */
-.contact{--tex:url("assets/tex_contact.jpg")}
+.contact{--tex:url("assets/tex_contact.webp")}
 .contact .inner{display:grid;grid-template-columns:50% 50%;align-items:center}
 .contact-left{z-index:10}
 .final-title{width:min(365px,28vw);margin:17px 0 28px}
@@ -1368,11 +1404,20 @@ section{position:relative}
 </style>
 <script id="v10-hero-pirate-signal-js">
 document.addEventListener('DOMContentLoaded',()=>{
- const hero=document.querySelector('.hero'); if(!hero) return;
- const title=hero.querySelector('.hero-title');
- const photo=hero.querySelector('.hero-photo img');
- if(title){['cyan','mag'].forEach(c=>{const x=title.cloneNode(true);x.className='hero-glitch-title '+c;x.removeAttribute('alt');hero.appendChild(x)})}
- if(photo){['cyan','mag'].forEach(c=>{const x=photo.cloneNode(true);x.className='hero-glitch-photo '+c;x.removeAttribute('alt');hero.appendChild(x)})}
+ // Ecos cian/magenta del glitch. El título ahora es texto (.hero-title-text), así que los ecos
+ // se insertan DENTRO del título para que coincidan exactamente con su posición y tamaño.
+ const ghost=(el,cls)=>{const html=el.innerHTML;['cyan','mag'].forEach(c=>{
+   const x=document.createElement('span');
+   x.className=cls+' '+c; x.setAttribute('aria-hidden','true');
+   x.innerHTML=html; el.appendChild(x);
+ })};
+ const hero=document.querySelector('.hero');
+ const title=hero&&hero.querySelector('.hero-title-text');
+ if(title) ghost(title,'hero-glitch-title');
+ const photo=hero&&hero.querySelector('.hero-photo img');
+ if(photo){['cyan','mag'].forEach(c=>{const x=photo.cloneNode(true);x.className='hero-glitch-photo '+c;x.alt='';x.setAttribute('aria-hidden','true');x.removeAttribute('fetchpriority');hero.appendChild(x)})}
+ const fin=document.querySelector('#contacto .final-title');
+ if(fin) ghost(fin,'final-title-ghost');
 });
 </script>
 
@@ -1845,7 +1890,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 </style>
 
 <style id="V45_P03_ELEMENTS">
-#marcas.brands-v45{--tex:url("assets/tex_brands.jpg");overflow:hidden!important;isolation:isolate}
+#marcas.brands-v45{--tex:url("assets/tex_brands.webp");overflow:hidden!important;isolation:isolate}
 #marcas .p03-layout{display:grid;grid-template-columns:37% 63%;align-items:center}
 #marcas .p03-left{height:82vh;position:relative;z-index:12}
 #marcas .p03-right{height:82vh;position:relative;z-index:14;padding:3vh 2.6vw 0 2.2vw}
@@ -2806,15 +2851,6 @@ document.addEventListener('DOMContentLoaded',()=>{
 </style>
 <style id="V118_LAIKA03_DISPLAY_ABOUT_TITLE">
 /* Pantallazo 08 — título editable con la tipografía propia Laika 03 Display */
-@font-face{
-  font-family:"Laika 03 Display";
-  src:url("assets/Laika03Display-Regular.woff2") format("woff2"),
-      url("assets/Laika03Display-Regular.woff") format("woff"),
-      url("assets/Laika03Display-Regular.otf") format("opentype");
-  font-style:normal;
-  font-weight:400;
-  font-display:swap;
-}
 #estudio .about-title{
   width:max-content;
   max-width:100%;
@@ -3116,22 +3152,46 @@ document.addEventListener('DOMContentLoaded',()=>{
   #ahora .news-category{font-size:17px!important}
 }
 </style>
+
+<style id="V124_PRODUCCION">
+/* V124 — ajustes de producción: glitch del título en texto, foco visible, animaciones fuera de pantalla */
+.hero .hero-title-text{position:relative;animation:titleHack 4.8s steps(1,end) infinite}
+.hero .hero-title-text .hero-glitch-title,
+#contacto .final-title .final-title-ghost{position:absolute;inset:0;left:0;top:0;width:100%;height:100%;transform:none;filter:none;font:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;white-space:inherit;pointer-events:none;mix-blend-mode:screen;opacity:0;z-index:1}
+.hero .hero-title-text .hero-glitch-title > span,
+#contacto .final-title .final-title-ghost > span{display:block}
+.hero .hero-title-text .hero-glitch-title.cyan,#contacto .final-title .final-title-ghost.cyan{color:#00ffef;filter:none}
+.hero .hero-title-text .hero-glitch-title.mag,#contacto .final-title .final-title-ghost.mag{color:#ff0074;filter:none}
+.hero .hero-title-text .hero-glitch-title.cyan{animation:ghostCyan 4.1s steps(1,end) infinite}
+.hero .hero-title-text .hero-glitch-title.mag{animation:ghostMag 5.3s steps(1,end) infinite}
+#contacto .final-title{position:relative}
+#contacto .final-title .final-title-ghost.cyan{animation:finalGhostCyan 6.1s steps(1,end) -.8s infinite}
+#contacto .final-title .final-title-ghost.mag{animation:finalGhostMag 7.3s steps(1,end) -2.4s infinite}
+@media(prefers-reduced-motion:reduce){.hero .hero-title-text{animation:none!important}.hero-glitch-title,.final-title-ghost{display:none!important}}
+
+/* Botones accesibles con teclado */
+.openvideo{cursor:pointer}
+.openvideo:focus-visible,.modal .close:focus-visible,.navlinks a:focus-visible,.contact-links a:focus-visible,.action a:focus-visible{outline:2px solid var(--acid);outline-offset:4px}
+
+/* Ahorro de CPU: las animaciones de pantallas que no se ven quedan en pausa */
+.screen.is-offscreen,.screen.is-offscreen *,.screen.is-offscreen::before,.screen.is-offscreen::after{animation-play-state:paused!important}
+</style>
 </head>
 <body>
-
+<main id="contenido">
 <section class="screen hero" id="inicio">
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:72%"></div><div class="grain"></div><div class="scan"></div>
   <nav class="topnav">
     <div class="wordmark">LAIKA<sup>03</sup></div>
     <div class="navlinks"><a href="#trabajos">TRABAJOS</a><a href="#servicios">SERVICIOS</a><a href="#estudio">ESTUDIO</a><a href="#premios">PREMIOS</a><a href="#contacto">CONTACTO</a><span>ES · 01</span></div>
   </nav>
-  <div class="hero-photo"><img src="assets/hero_carlos_keyboard_tattoo_v120.png" alt="Carlos Calvo y una productora creando música con teclados y sintetizadores"></div>
+  <div class="hero-photo"><img fetchpriority="high" decoding="async" src="assets/hero_carlos_keyboard_tattoo_v120.webp" alt="Carlos Calvo y una productora creando música con teclados y sintetizadores"></div>
   <div class="inner">
     <div class="hero-copy">
       <div class="hero-kicker">ESTUDIO CREATIVO DE AUDIO</div>
-      <div class="editable-display laika-display-title hero-title-text chrome-shift" role="heading" aria-level="1"><span>HACEMOS QUE LAS MARCAS</span><span>SUENEN A LO QUE SON</span></div>
+      <h1 class="editable-display laika-display-title hero-title-text chrome-shift"><span>HACEMOS QUE LAS MARCAS</span><span>SUENEN A LO QUE SON</span></h1>
       <p class="hero-purpose">No hacemos música solamente para acompañar una pieza. Creamos música y universos sonoros con una razón: ayudar a cada marca a expresar quién es, diferenciarse y conectar de verdad con las personas.<br><br>Escuchamos su esencia, entendemos sus desafíos y los transformamos en una identidad sonora propia, reconocible y capaz de vivir en cada punto de contacto.</p>
-      <div class="action hero-explore openvideo" data-video="assets/reel.mp4" data-title="LAIKA 03 — REEL 02:19"><span class="circle">↓</span>EXPLORA</div>
+      <div class="action hero-explore openvideo" data-video="assets/reel.mp4" data-title="LAIKA 03 — REEL 02:19" role="button" tabindex="0" aria-label="Ver video: LAIKA 03 — REEL 02:19"><span class="circle">↓</span>EXPLORA</div>
     </div>
   </div>
 </section>
@@ -3143,18 +3203,18 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="inner">
     <div class="news-copy">
       <div class="wordmark">LAIKA<sup>03</sup></div>
-      <div class="editable-display laika-display-title news-heading chrome-shift" role="heading" aria-level="1"><span>AHORA EN</span><span>LAIKA</span></div>
+      <h2 class="editable-display laika-display-title news-heading chrome-shift"><span>AHORA EN</span><span>LAIKA</span></h2>
       <div class="news-category">REMIX</div>
       <p class="body">Un remix no es solamente una nueva versión. Es descubrir todo lo que una canción todavía puede ser: reinterpretarla, transformarla y llevarla a nuevos sonidos, nuevas pistas y nuevas audiencias.<br><br>Estamos trabajando junto a <b>Reebok</b> en el remix<br>de una canción que millones de personas ya conocen, llevándola a un territorio completamente diferente.<br><br><b>Electrónica, pista de baile y una edición especial en vinilo.</b><br><br>Muy pronto podremos contar quién es. Y, sobre todo, dejar que la escuchen como nunca antes.</p>
     </div>
     <div class="news-stage"><div class="v42-noise"></div><div class="v42-static"></div>
-      <img class="gold lobster" src="assets/lobster_gold_hires_v27.png" alt="">
-      <img class="gold cassette" src="assets/cassette_user_clean.png" alt=""><div class="cassette-laika" aria-hidden="true">LAIKA</div>
-      <img class="gold headphones" src="assets/headphones_hires_clean_v36.png" alt="">
-      <img class="gold capsule" src="assets/capsule_user_clean.png" alt="">
-      <div class="news-video a"><video src="assets/pant02_video_01.mp4" autoplay muted loop playsinline></video></div>
-      <div class="news-video b"><video src="assets/pant02_video_02.mp4" autoplay muted loop playsinline></video></div>
-      <div class="news-video c"><video src="assets/pant02_video_03.mp4" autoplay muted loop playsinline></video></div>
+      <img loading="lazy" decoding="async" class="gold lobster" src="assets/lobster_gold_hires_v27.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold cassette" src="assets/cassette_user_clean.webp" alt=""><div class="cassette-laika" aria-hidden="true">LAIKA</div>
+      <img loading="lazy" decoding="async" class="gold headphones" src="assets/headphones_hires_clean_v36.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold capsule" src="assets/capsule_user_clean.webp" alt="">
+      <div class="news-video a"><video class="bg-video" data-src="assets/pant02_video_01.mp4" poster="assets/poster_pant02_video_01.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="news-video b"><video class="bg-video" data-src="assets/pant02_video_02.mp4" poster="assets/poster_pant02_video_02.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="news-video c"><video class="bg-video" data-src="assets/pant02_video_03.mp4" poster="assets/poster_pant02_video_03.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
       <div class="news-tag">PRENSANDO UNA NUEVA VIDA PARA UNA CANCIÓN QUE TODOS CONOCEN. · VINILO</div>
     </div>
   </div>
@@ -3166,50 +3226,50 @@ document.addEventListener('DOMContentLoaded',()=>{
 <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="grain"></div><div class="scan"></div>
 <div class="inner p03-layout">
  <div class="p03-left">
-  <img class="p03-headphones" src="assets/headphones_hires_clean_v36.png" alt="">
-  <div class="p03-tv-wrap"><div class="p03-eye"><img src="assets/eye_glitch_fullscreen_v48.jpg" alt=""></div><img class="p03-tv" src="assets/tv_gold_eye_final_v61.png" alt=""></div>
-  <img class="p03-ring" src="assets/ring_gold_hires_v45.png" alt="">
-  <img class="p03-capsule" src="assets/capsule_hires_clean_v54.png" alt="">
+  <img loading="lazy" decoding="async" class="p03-headphones" src="assets/headphones_hires_clean_v36.webp" alt="">
+  <div class="p03-tv-wrap"><div class="p03-eye"><img loading="lazy" decoding="async" src="assets/eye_glitch_fullscreen_v48.webp" alt=""></div><img loading="lazy" decoding="async" class="p03-tv" src="assets/tv_gold_eye_final_v61.webp" alt=""></div>
+  <img loading="lazy" decoding="async" class="p03-ring" src="assets/ring_gold_hires_v45.webp" alt="">
+  <img loading="lazy" decoding="async" class="p03-capsule" src="assets/capsule_hires_clean_v54.webp" alt="">
   <div class="p03-icon-glitch g1"></div><div class="p03-icon-glitch g2"></div><div class="p03-icon-glitch g3"></div>
   <div class="p03-noise-field"></div>
   <div class="p03-pixel r1"></div><div class="p03-pixel r2"></div><div class="p03-pixel r3"></div>
   <div class="p03-pixel r4"></div><div class="p03-pixel r5"></div><div class="p03-pixel r6"></div>
  </div>
  <div class="p03-right">
-  <div class="editable-display laika-display-title p03-title-text chrome-shift" role="heading" aria-level="1"><span>MARCAS QUE CONFIARON</span><span>EN SONAR DIFERENTE</span></div>
+  <h2 class="editable-display laika-display-title p03-title-text chrome-shift"><span>MARCAS QUE CONFIARON</span><span>EN SONAR DIFERENTE</span></h2>
   <p class="p03-copy">Cada una de estas marcas nos permitió proponer nuevos caminos, desafiar lo esperado y aportar algo especial a sus piezas.<br><br>Esa confianza se convirtió en música, identidades y universos sonoros capaces de conectar con las personas y producir grandes resultados.<br><br>Porque no basta con sonar bien. Hay que sonar propio, ser diferente y construir algo que nadie más pueda confundir.</p>
   <div class="p03-logos"><div class="p03-brand p03-brand-d1">
-  <img src="assets/logo_d1_white_v46.png" alt="D1">
+  <img loading="lazy" decoding="async" src="assets/logo_d1_white_v46.webp" alt="D1">
 </div><div class="p03-brand p03-brand-coca">
-  <img src="assets/logo_coca_white_v46.png" alt="Coca-Cola">
+  <img loading="lazy" decoding="async" src="assets/logo_coca_white_v46.webp" alt="Coca-Cola">
 </div><div class="p03-brand p03-brand-pepsico">
-  <img src="assets/logo_pepsico_white_v46.png" alt="PepsiCo">
+  <img loading="lazy" decoding="async" src="assets/logo_pepsico_white_v46.webp" alt="PepsiCo">
 </div><div class="p03-brand p03-brand-bavaria">
-  <img src="assets/logo_bavaria_white_v46.png" alt="Bavaria">
+  <img loading="lazy" decoding="async" src="assets/logo_bavaria_white_v46.webp" alt="Bavaria">
 </div><div class="p03-brand p03-brand-alpina">
-  <img src="assets/logo_alpina_white_v46.png" alt="Alpina">
+  <img loading="lazy" decoding="async" src="assets/logo_alpina_white_v46.webp" alt="Alpina">
 </div><div class="p03-brand p03-brand-nutresa">
-  <img src="assets/logo_nutresa_white_v46.png" alt="Grupo Nutresa">
+  <img loading="lazy" decoding="async" src="assets/logo_nutresa_white_v46.webp" alt="Grupo Nutresa">
 </div><div class="p03-brand p03-brand-exito">
-  <img src="assets/logo_exito_white_v46.png" alt="Éxito">
+  <img loading="lazy" decoding="async" src="assets/logo_exito_white_v46.webp" alt="Éxito">
 </div><div class="p03-brand p03-brand-homecenter">
-  <img src="assets/logo_homecenter_white_v46.png" alt="Homecenter">
+  <img loading="lazy" decoding="async" src="assets/logo_homecenter_white_v46.webp" alt="Homecenter">
 </div><div class="p03-brand p03-brand-makro">
-  <img src="assets/logo_makro_white_v46.png" alt="Makro">
+  <img loading="lazy" decoding="async" src="assets/logo_makro_white_v46.webp" alt="Makro">
 </div><div class="p03-brand p03-brand-toyota">
-  <img src="assets/logo_toyota_white_v46.png" alt="Toyota">
+  <img loading="lazy" decoding="async" src="assets/logo_toyota_white_v46.webp" alt="Toyota">
 </div><div class="p03-brand p03-brand-chevrolet">
-  <img src="assets/logo_chevrolet_white_v46.png" alt="Chevrolet">
+  <img loading="lazy" decoding="async" src="assets/logo_chevrolet_white_v46.webp" alt="Chevrolet">
 </div><div class="p03-brand p03-brand-ford">
-  <img src="assets/logo_ford_white_v46.png" alt="Ford">
+  <img loading="lazy" decoding="async" src="assets/logo_ford_white_v46.webp" alt="Ford">
 </div><div class="p03-brand p03-brand-bancolombia">
-  <img src="assets/logo_bancolombia_white_v46.png" alt="Bancolombia">
+  <img loading="lazy" decoding="async" src="assets/logo_bancolombia_white_v46.webp" alt="Bancolombia">
 </div><div class="p03-brand p03-brand-bbva">
-  <img src="assets/logo_bbva_white_v46.png" alt="BBVA">
+  <img loading="lazy" decoding="async" src="assets/logo_bbva_white_v46.webp" alt="BBVA">
 </div><div class="p03-brand p03-brand-claro">
-  <img src="assets/logo_claro_white_v46.png" alt="Claro">
+  <img loading="lazy" decoding="async" src="assets/logo_claro_white_v46.webp" alt="Claro">
 </div><div class="p03-brand p03-brand-tigo">
-  <img src="assets/logo_tigo_white_v46.png" alt="Tigo">
+  <img loading="lazy" decoding="async" src="assets/logo_tigo_white_v46.webp" alt="Tigo">
 </div></div></div></div><div class="p03-tear a"></div><div class="p03-tear b"></div><div class="p03-burst"></div>
 </section>
 
@@ -3220,13 +3280,13 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="work-vstripe v1"></div><div class="work-vstripe v2"></div><div class="work-vstripe v3"></div>
   <div class="work-data-block b1"></div><div class="work-data-block b2"></div><div class="work-data-block b3"></div><div class="work-data-block b4"></div>
   <div class="inner">
-    <div class="master-title laika-display-title work-title chrome-shift" role="heading" aria-level="1"><span>PIEZAS</span><span>DESTACADAS</span></div>
+    <h2 class="master-title laika-display-title work-title chrome-shift"><span>PIEZAS</span><span>DESTACADAS</span></h2>
     <p class="work-intro">Estas son algunas de las piezas que más nos ha emocionado crear: proyectos en los que encontramos una idea especial y la convertimos en música, sonido y emoción.<br><br>Una selección para que escuches lo que hicimos y puedas imaginar lo que podríamos crear juntos.</p>
     <div class="work-grid">
-      <article class="work-card openvideo" data-video="assets/conmebol.mp4" data-title="CONMEBOL — Música original · Himno"><div class="pic"><img src="assets/conmebol.jpg" alt=""></div><div class="meta"><strong>CONMEBOL</strong><span>MÚSICA ORIGINAL · HIMNO</span></div></article>
-      <article class="work-card openvideo" data-video="assets/festival.mp4" data-title="FESTIVAL CYPHER — Música original"><div class="pic"><img src="assets/festival.jpg" alt=""></div><div class="meta"><strong>FESTIVAL CYPHER</strong><span>MÚSICA ORIGINAL</span></div></article>
-      <article class="work-card openvideo" data-video="assets/ajinomen.mp4" data-title="AJINOMEN"><div class="pic"><img src="assets/ajinomen.jpg" alt=""></div><div class="meta"><strong>AJINOMEN</strong><span>MÚSICA ORIGINAL · DISEÑO SONORO · LOCUCIÓN</span></div></article>
-      <article class="work-card openvideo" data-video="assets/manzana.mp4" data-title="MANZANA POSTOBÓN"><div class="pic"><img src="assets/manzana.jpg" alt=""></div><div class="meta"><strong>MANZANA POSTOBÓN</strong><span>MÚSICA ORIGINAL · DISEÑO SONORO · LOCUCIÓN</span></div></article>
+      <article class="work-card openvideo" data-video="assets/conmebol.mp4" data-title="CONMEBOL — Música original · Himno" role="button" tabindex="0" aria-label="Ver video: CONMEBOL — Música original · Himno"><div class="pic"><img loading="lazy" decoding="async" src="assets/conmebol.webp" alt=""></div><div class="meta"><strong>CONMEBOL</strong><span>MÚSICA ORIGINAL · HIMNO</span></div></article>
+      <article class="work-card openvideo" data-video="assets/festival.mp4" data-title="FESTIVAL CYPHER — Música original" role="button" tabindex="0" aria-label="Ver video: FESTIVAL CYPHER — Música original"><div class="pic"><img loading="lazy" decoding="async" src="assets/festival.webp" alt=""></div><div class="meta"><strong>FESTIVAL CYPHER</strong><span>MÚSICA ORIGINAL</span></div></article>
+      <article class="work-card openvideo" data-video="assets/ajinomen.mp4" data-title="AJINOMEN" role="button" tabindex="0" aria-label="Ver video: AJINOMEN"><div class="pic"><img loading="lazy" decoding="async" src="assets/ajinomen.webp" alt=""></div><div class="meta"><strong>AJINOMEN</strong><span>MÚSICA ORIGINAL · DISEÑO SONORO · LOCUCIÓN</span></div></article>
+      <article class="work-card openvideo" data-video="assets/manzana.mp4" data-title="MANZANA POSTOBÓN" role="button" tabindex="0" aria-label="Ver video: MANZANA POSTOBÓN"><div class="pic"><img loading="lazy" decoding="async" src="assets/manzana.webp" alt=""></div><div class="meta"><strong>MANZANA POSTOBÓN</strong><span>MÚSICA ORIGINAL · DISEÑO SONORO · LOCUCIÓN</span></div></article>
       <article class="work-card pending"><div class="pic">+ MÁS TRABAJOS</div><div class="meta"><strong>PORTAFOLIO</strong><span>PRÓXIMAMENTE</span></div></article>
     </div>
   </div>
@@ -3237,16 +3297,16 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:79%"></div><div class="grain"></div><div class="scan"></div>
   <div class="inner">
     <div class="d1-copy">
-      <div class="master-title laika-display-title d1-title chrome-shift" role="heading" aria-level="1"><span>D1 × LAIKA</span><span>CONSTRUIMOS SONIDO</span><span>JUNTOS</span></div>
+      <h2 class="master-title laika-display-title d1-title chrome-shift"><span>D1 × LAIKA</span><span>CONSTRUIMOS SONIDO</span><span>JUNTOS</span></h2>
       <p class="body">No somos solamente un proveedor. Somos memoria, criterio y continuidad sonora dentro del equipo.<br><br>Ser aliado de un equipo de mercadeo significa dejar de empezar desde cero en cada brief. Es conocer la marca, su historia, su tono, lo que ya funcionó y lo que está cambiando.<br><br>Durante años hemos acompañado a D1 creando música original, diseño sonoro y voces para distintos momentos. Esa continuidad permite responder más rápido, cuidar la coherencia y proponer antes de que todo esté escrito.<br><br>Un proveedor entrega una pieza. Un aliado ayuda a construir el sistema y sabe por qué cada pieza debe sonar como suena.<br><br><b>PUEDES LLAMARNOS PARA UNA PIEZA<br>O PODEMOS CONVERTIRNOS EN TU EQUIPO DE AUDIO.</b></p>
     </div>
     <div class="d1-stage">
-      <img class="gold goldbar" src="assets/goldbar.png" alt="">
-      <img class="gold headphones" src="assets/headphones_gold_screen05_v81.png" alt="">
+      <img loading="lazy" decoding="async" class="gold goldbar" src="assets/goldbar.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold headphones" src="assets/headphones_gold_screen05_v81.webp" alt="">
       <div class="d1-code" aria-hidden="true"></div>
       <div class="d1-register r1" aria-hidden="true"></div><div class="d1-register r2" aria-hidden="true"></div><div class="d1-register r3" aria-hidden="true"></div>
       <div class="d1-packet p1" aria-hidden="true"></div><div class="d1-packet p2" aria-hidden="true"></div><div class="d1-packet p3" aria-hidden="true"></div>
-      <div class="d1-video"><video src="assets/d1.mp4" autoplay muted loop playsinline></video></div>
+      <div class="d1-video"><video class="bg-video" data-src="assets/d1.mp4" poster="assets/poster_d1.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
     </div>
   </div>
 </section>
@@ -3256,7 +3316,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:74%"></div><div class="svc-bg-pixel" aria-hidden="true"></div><div class="svc-bg-macro" aria-hidden="true"></div><div class="svc-bg-sync" aria-hidden="true"></div><div class="grain"></div><div class="scan"></div>
   <div class="inner">
     <div class="services-copy">
-      <div class="master-title laika-display-title services-title chrome-shift" role="heading" aria-level="1"><span>TODO LO QUE NECESITA</span><span>UNA IDEA PARA SONAR</span></div>
+      <h2 class="master-title laika-display-title services-title chrome-shift"><span>TODO LO QUE NECESITA</span><span>UNA IDEA PARA SONAR</span></h2>
       <div class="service-list-copy">
         <div><strong>01 · IDENTIDAD SONORA</strong>Sistemas sonoros reconocibles y adaptables para marcas.</div>
         <div><strong>02 · MÚSICA ORIGINAL</strong>Composición y producción para<br>marcas, contenidos y experiencias.</div>
@@ -3267,9 +3327,9 @@ document.addEventListener('DOMContentLoaded',()=>{
       </div>
     </div>
     <div class="service-art">
-      <img class="gold cassette1" src="assets/cassette_tilted_screen06_v90.png" alt="">
-      <img class="gold cassette2" src="assets/cassette_upright_screen06_v90.png" alt="">
-      <img class="gold lobster" src="assets/lobster_gold_screen06_v90.png" alt="">
+      <img loading="lazy" decoding="async" class="gold cassette1" src="assets/cassette_tilted_screen06_v90.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold cassette2" src="assets/cassette_upright_screen06_v90.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold lobster" src="assets/lobster_gold_screen06_v90.webp" alt="">
       <div class="svc-dropout t1" aria-hidden="true"></div><div class="svc-dropout t2" aria-hidden="true"></div><div class="svc-dropout t3" aria-hidden="true"></div>
       <div class="svc-tape-head" aria-hidden="true"></div><div class="svc-spool s1" aria-hidden="true"></div><div class="svc-spool s2" aria-hidden="true"></div>
     </div>
@@ -3281,16 +3341,16 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:85%"></div><div class="method-data-grid" aria-hidden="true"></div><div class="method-vector-tear" aria-hidden="true"></div><div class="method-thrust-noise" aria-hidden="true"></div><div class="method-noise-storm" aria-hidden="true"></div><div class="grain"></div><div class="scan"></div>
   <div class="inner">
     <div>
-      <div class="master-title laika-display-title method-title chrome-shift" role="heading" aria-level="1"><span>MÉTODO</span><span>LAIKA</span></div>
+      <h2 class="master-title laika-display-title method-title chrome-shift"><span>MÉTODO</span><span>LAIKA</span></h2>
       <div class="method-copy-grid">
         <p class="body">Una identidad sonora no debería comenzar componiendo música. Debería comenzar entendiendo qué necesita decir una marca, dónde vive y cómo se relaciona con las personas. Por eso desarrollamos una metodología que nos permite convertir esa escucha en decisiones, sumar valor a tu marca y ayudarte a obtener resultados reales.</p>
         <div class="method-list"><span class="method-step"><b>01 · ESCUCHAR</b><em>Entender el contexto antes de intervenir.</em></span><span class="method-step"><b>02 · INVESTIGAR</b><em>Marca, cultura, audiencia, competencia y entorno.</em></span><span class="method-step"><b>03 · INTERPRETAR</b><em>Convertir hallazgos en decisiones sonoras.</em></span><span class="method-step"><b>04 · DISEÑAR</b><em>Construir un sistema, no solamente una pieza.</em></span><span class="method-step"><b>05 · PROBAR</b><em>Escuchar qué funciona antes de cerrar.</em></span><span class="method-step"><b>06 · IMPLEMENTAR</b><em>Llevar el sistema a todos sus puntos de contacto.</em></span><span class="method-step"><b>07 · APRENDER</b><em>Observar, documentar y evolucionar.</em></span></div>
       </div>
     </div>
     <div class="method-art">
-      <img class="gold rocket-a" src="assets/rocket_gold_screen08_v99.png" alt="">
-      <img class="gold rocket-b" src="assets/rocket_gold_screen08_v99.png" alt="">
-      <img class="gold method-ring" src="assets/ring.png" alt="">
+      <img loading="lazy" decoding="async" class="gold rocket-a" src="assets/rocket_gold_screen08_v99.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold rocket-b" src="assets/rocket_gold_screen08_v99.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold method-ring" src="assets/ring.webp" alt="">
     </div>
   </div>
 </section>
@@ -3300,13 +3360,13 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:70%"></div><div class="grain"></div><div class="scan"></div>
   <div class="inner">
     <div class="about-left">
-      <div class="master-title laika-display-title about-title chrome-shift" role="heading" aria-level="1"><span>QUIÉNES</span><span>SOMOS</span></div>
+      <h2 class="master-title laika-display-title about-title chrome-shift"><span>QUIÉNES</span><span>SOMOS</span></h2>
       <p class="about-copy">Somos músicos. Productores. Creativos. Curiosos. Exploradores.<br><br>Antes de ser un estudio, somos músicos.<br><br>Llevamos más de 20 años componiendo, tocando, produciendo, grabando y explorando todas las formas en las que el sonido puede transformar una idea.<br><br>Hemos pasado miles de horas entre instrumentos, estudios, escenarios, voces, máquinas y canciones. Pero la experiencia nunca nos quitó la curiosidad. Todavía nos emociona encontrar un sonido inesperado, descubrir una melodía y sentir el momento exacto en el que una idea comienza a tener vida.<br><br>Esa mezcla de oficio, intuición y pasión es la que llevamos a cada proyecto.<br><br>Porque después de tantos años seguimos creyendo lo mismo: siempre existe una manera más emocionante, más auténtica y más humana de hacer sonar una idea.</p>
     </div>
     <div class="about-photo">
-      <img class="base" src="assets/about_studio_team_v111.png" alt="Equipo de Laika 03 trabajando en el estudio">
-      <img class="gold headphones" src="assets/about_headphones_hq_v121_2x.png" alt="">
-      <img class="gold capsule" src="assets/about_capsule_hq_v121.png" alt="">
+      <img loading="lazy" decoding="async" class="base" src="assets/about_studio_team_v111.webp" alt="Equipo de Laika 03 trabajando en el estudio">
+      <img loading="lazy" decoding="async" class="gold headphones" src="assets/about_headphones_hq_v121_2x.webp" alt="">
+      <img loading="lazy" decoding="async" class="gold capsule" src="assets/about_capsule_hq_v121.webp" alt="">
     </div>
   </div>
 </section>
@@ -3316,11 +3376,11 @@ document.addEventListener('DOMContentLoaded',()=>{
   <div class="artbed"></div><div class="texture"></div><div class="glitch-blocks"></div><div class="glitch-lines"></div><div class="signal-tear" style="--y:78%"></div><div class="grain"></div><div class="scan"></div>
   <div class="inner">
     <div>
-      <div class="master-title laika-display-title awards-title chrome-shift" role="heading" aria-level="1"><span>PREMIOS</span></div>
+      <h2 class="master-title laika-display-title awards-title chrome-shift"><span>PREMIOS</span></h2>
       <div class="master-title laika-display-title awards-num chrome-shift" aria-label="263"><span class="digit d2">2</span><span class="digit d6">6</span><span class="digit d3">3</span></div>
       <div class="awards-copy">El reconocimiento importa. Pero más nos importa lo que demuestra: décadas resolviendo ideas con oficio, curiosidad y sonido.<div class="mono">CANNES LIONS / LIA / NEW YORK FESTIVALS / FIAP / EL DORADO / EFFIE</div></div>
     </div>
-    <div class="awards-art"><img class="awards-base" src="assets/awards_hq.jpg" alt=""><img class="awards-echo" src="assets/awards_hq.jpg" alt="" aria-hidden="true"><div class="awards-corrupt" aria-hidden="true"></div><div class="awards-noise" aria-hidden="true"></div><div class="awards-scanburst" aria-hidden="true"></div></div>
+    <div class="awards-art"><img loading="lazy" decoding="async" class="awards-base" src="assets/awards_hq.webp" alt=""><img loading="lazy" decoding="async" class="awards-echo" src="assets/awards_hq.webp" alt="" aria-hidden="true"><div class="awards-corrupt" aria-hidden="true"></div><div class="awards-noise" aria-hidden="true"></div><div class="awards-scanburst" aria-hidden="true"></div></div>
   </div>
 </section>
 
@@ -3333,40 +3393,74 @@ TELEMETRY 04:18:22 / BOG 4.7110°N
 CARRIER 48.000 kHz / 24 BIT</div>
   <div class="inner">
     <div class="contact-left">
-      <div class="master-title laika-display-title final-title chrome-shift" role="heading" aria-level="1"><span>QUEREMOS SER</span><span>TU ALIADO</span></div>
+      <h2 class="master-title laika-display-title final-title chrome-shift"><span>QUEREMOS SER</span><span>TU ALIADO</span></h2>
       <div class="action"><a class="circle" href="mailto:AUDIO@LAIKA03.COM">→</a>HABLEMOS</div>
       <p class="contact-copy"><b>CUANDO CONOCEMOS TU MARCA, DEJAMOS DE EMPEZAR DE CERO.</b><br><br>Entendemos tu historia, tu tono, lo que ya ha funcionado y hacia dónde quieres ir. Eso nos permite responder más rápido, cuidar tu identidad y proponer nuevas posibilidades antes de que todo esté escrito.<br><br>Porque un buen aliado no solamente ejecuta un brief. Lo entiende, lo cuestiona y ayuda a hacerlo mejor.</p>
       <div class="contact-links"><a href="mailto:AUDIO@LAIKA03.COM">AUDIO@LAIKA03.COM</a><a href="https://www.instagram.com/laika_studio" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://www.linkedin.com/in/carlos-eduardo-calvo-carrizosa-51526939" target="_blank" rel="noopener">LINKEDIN</a></div>
     </div>
-    <div class="moon-wrap"><img class="moon-echo" src="assets/moon_hyperreal_screen10_v106.png" alt="" aria-hidden="true"><img class="moon-photo" src="assets/moon_hyperreal_screen10_v106.png" alt="Luna hiperrealista"></div>
+    <div class="moon-wrap"><img loading="lazy" decoding="async" class="moon-echo" src="assets/moon_hyperreal_screen10_v106.webp" alt="" aria-hidden="true"><img loading="lazy" decoding="async" class="moon-photo" src="assets/moon_hyperreal_screen10_v106.webp" alt="Luna hiperrealista"></div>
   </div>
   <footer class="footer"><span>LAIKA<sup>03</sup></span><span>ESTUDIO CREATIVO DE AUDIO</span><span>BOGOTÁ, CO</span></footer>
 </section>
+</main>
 
-<div class="modal" id="modal" aria-hidden="true">
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modalbox">
     <div class="modal-title" id="modalTitle"></div>
-    <button class="close" id="close">×</button>
+    <button class="close" id="close" type="button" aria-label="Cerrar video">×</button>
     <video id="modalVideo" controls playsinline></video>
   </div>
 </div>
 
 <script>
-const modal=document.getElementById('modal'),mv=document.getElementById('modalVideo'),mt=document.getElementById('modalTitle');
+const modal=document.getElementById('modal'),mv=document.getElementById('modalVideo'),mt=document.getElementById('modalTitle'),closeBtn=document.getElementById('close');
+let lastFocus=null;
 function openVideo(src,title){
+  lastFocus=document.activeElement;
   mv.src=src; mt.textContent=title||'';
   modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
   document.body.style.overflow='hidden'; mv.play().catch(()=>{});
+  closeBtn.focus();
 }
 function closeVideo(){
+  if(!modal.classList.contains('open')) return;
   mv.pause(); mv.removeAttribute('src'); mv.load();
   modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
   document.body.style.overflow='';
+  if(lastFocus) lastFocus.focus();
 }
-document.querySelectorAll('.openvideo').forEach(el=>el.addEventListener('click',()=>openVideo(el.dataset.video,el.dataset.title)));
-document.getElementById('close').addEventListener('click',closeVideo);
+document.querySelectorAll('.openvideo').forEach(el=>{
+  el.addEventListener('click',()=>openVideo(el.dataset.video,el.dataset.title));
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openVideo(el.dataset.video,el.dataset.title)}});
+});
+closeBtn.addEventListener('click',closeVideo);
 modal.addEventListener('click',e=>{if(e.target===modal)closeVideo()});
-addEventListener('keydown',e=>{if(e.key==='Escape')closeVideo()});
+addEventListener('keydown',e=>{
+  if(!modal.classList.contains('open')) return;
+  if(e.key==='Escape') closeVideo();
+  if(e.key==='Tab'){ // mantiene el foco dentro del modal
+    const f=[closeBtn,mv]; const i=f.indexOf(document.activeElement);
+    e.preventDefault(); f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();
+  }
+});
+
+// Videos de fondo: se descargan y reproducen solo cuando están en pantalla
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bgVideos=document.querySelectorAll('video.bg-video');
+if('IntersectionObserver' in window){
+  const vio=new IntersectionObserver(entries=>entries.forEach(({target:v,isIntersecting})=>{
+    if(isIntersecting){
+      if(!v.src){v.src=v.dataset.src}
+      if(!reduceMotion) v.play().catch(()=>{});
+    }else if(!v.paused){v.pause()}
+  }),{rootMargin:'200px 0px'});
+  bgVideos.forEach(v=>vio.observe(v));
+  // Pausa las animaciones CSS de las pantallas que no se ven
+  const sio=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>target.classList.toggle('is-offscreen',!isIntersecting)),{rootMargin:'100px 0px'});
+  document.querySelectorAll('.screen').forEach(s=>sio.observe(s));
+}else{
+  bgVideos.forEach(v=>{v.src=v.dataset.src; if(!reduceMotion) v.play().catch(()=>{})});
+}
 </script>
 </body>
 </html>
